@@ -3,15 +3,15 @@ module github.com/thingzio/devpulse
 go 1.27.1
 
 require (
-	cloud.google.com/go/run v1.24.1
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	cloud.google.com/go/run v1.25.0
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/google/go-github/v83 v83.0.0
 	github.com/lib/pq v1.12.3
 	github.com/mchmarny/reputer v0.5.1
 	github.com/stretchr/testify v1.12.1
 	github.com/testcontainers/testcontainers-go v0.45.0
 	github.com/testcontainers/testcontainers-go/modules/postgres v0.45.0
-	golang.org/x/sync v0.24.0
+	golang.org/x/sync v0.25.0
 )
 
 require (
@@ -20,7 +20,7 @@ require (
 	cloud.google.com/go/auth/oauth2adapt v0.3.0 // indirect
 	cloud.google.com/go/compute/metadata v0.10.0 // indirect
 	cloud.google.com/go/iam v1.14.0 // indirect
-	cloud.google.com/go/longrunning v1.3.0 // indirect
+	cloud.google.com/go/longrunning v1.5.0 // indirect
 	dario.cat/mergo v1.0.2 // indirect
 	github.com/Azure/go-ansiterm v0.0.0-20261006220739-8c912ac31dd4 // indirect
 	github.com/Microsoft/go-winio v0.6.2 // indirect

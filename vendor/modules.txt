@@ -32,13 +32,13 @@ cloud.google.com/go/compute/metadata
 # cloud.google.com/go/iam v1.14.0
 ## explicit; go 1.26.0
 cloud.google.com/go/iam/apiv1/iampb
-# cloud.google.com/go/longrunning v1.3.0
+# cloud.google.com/go/longrunning v1.5.0
 ## explicit; go 1.26.0
 cloud.google.com/go/longrunning
 cloud.google.com/go/longrunning/autogen
 cloud.google.com/go/longrunning/autogen/longrunningpb
 cloud.google.com/go/longrunning/internal
-# cloud.google.com/go/run v1.24.1
+# cloud.google.com/go/run v1.25.0
 ## explicit; go 1.26.0
 cloud.google.com/go/run/apiv2
 cloud.google.com/go/run/apiv2/runpb
@@ -110,7 +110,7 @@ github.com/go-logr/stdr
 ## explicit; go 1.12
 github.com/go-ole/go-ole
 github.com/go-ole/go-ole/oleutil
-# github.com/golang-jwt/jwt/v5 v5.3.1
+# github.com/golang-jwt/jwt/v5 v5.4.0
 ## explicit; go 1.21
 github.com/golang-jwt/jwt/v5
 # github.com/google/go-github/v83 v83.0.0
@@ -382,7 +382,7 @@ golang.org/x/oauth2/google/internal/stsexchange
 golang.org/x/oauth2/internal
 golang.org/x/oauth2/jws
 golang.org/x/oauth2/jwt
-# golang.org/x/sync v0.24.0
+# golang.org/x/sync v0.25.0
 ## explicit; go 1.26.0
 golang.org/x/sync/errgroup
 golang.org/x/sync/semaphore
